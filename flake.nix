@@ -8,11 +8,8 @@
     { self, ... }@inputs:
     let
       inherit (inputs.nixpkgs) lib;
-      inherit (lib) recursiveUpdate;
-      inherit (inputs.flake-utils.lib) eachSystem system;
-      supportedSystems = with system; [
-        x86_64-linux
-      ];
+      inherit (lib) mapAttrs recursiveUpdate;
+      inherit (inputs.flake-utils.lib) eachDefaultSystem;
       overlay = import ./default.nix;
     in
     recursiveUpdate
@@ -20,16 +17,25 @@
         overlays.default = overlay;
       }
       (
-        eachSystem supportedSystems (
+        eachDefaultSystem (
           system:
           let
             pkgs = import inputs.nixpkgs {
               inherit system;
               overlays = [ overlay ];
             };
+            supportedPythons = {
+              inherit (pkgs.pythonInterpreters)
+                python312
+                python313
+                python314
+                ;
+              default = pkgs.python3;
+            };
+            eachPython = f: mapAttrs (_: python: f python) supportedPythons;
           in
           rec {
-            packages.default = pkgs.python3Packages.djangolg;
+            packages = eachPython (python: python.pkgs.djangolg);
             checks = packages;
           }
         )
