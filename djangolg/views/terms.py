@@ -13,9 +13,6 @@
 # the License.
 """Terms and Conditions view module for djangolg."""
 
-from __future__ import print_function
-from __future__ import unicode_literals
-
 from django.http import JsonResponse
 from django.views.generic import View
 

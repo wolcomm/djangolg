@@ -13,9 +13,6 @@
 # the License.
 """Test configuration setup for djangolg."""
 
-from __future__ import print_function
-from __future__ import unicode_literals
-
 
 def pytest_configure():
     """Configure pytest."""

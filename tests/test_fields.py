@@ -13,9 +13,6 @@
 # the License.
 """Field test classes for djangolg."""
 
-from __future__ import print_function
-from __future__ import unicode_literals
-
 from django.core.exceptions import ValidationError
 from django.test import TestCase
 

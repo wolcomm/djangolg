@@ -13,9 +13,6 @@
 # the License.
 """Dummy model classes for djangolg tests."""
 
-from __future__ import print_function
-from __future__ import unicode_literals
-
 from djangolg import models
 
 

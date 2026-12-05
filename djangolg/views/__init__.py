@@ -13,8 +13,6 @@
 # the License.
 """View classes for djangolg."""
 
-from __future__ import print_function
-from __future__ import unicode_literals
 
 from djangolg.views.index import IndexView # noqa
 from djangolg.views.lg import LookingGlassJsonView # noqa

@@ -13,9 +13,6 @@
 # the License.
 """Dummy Looking Glass command execution module for testing."""
 
-from __future__ import print_function
-from __future__ import unicode_literals
-
 from djangolg import dialects, lg, models
 
 

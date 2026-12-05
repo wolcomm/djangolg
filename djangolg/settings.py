@@ -13,8 +13,6 @@
 # the License.
 """Configuration settings for djangolg."""
 
-from __future__ import unicode_literals
-
 from django.conf import settings
 
 # Network display name

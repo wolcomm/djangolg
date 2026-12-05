@@ -14,8 +14,6 @@
 # the License.
 """Upgrade migration definition for djangolg for version 0.2.2."""
 
-from __future__ import unicode_literals
-
 from django.db import migrations, models
 
 

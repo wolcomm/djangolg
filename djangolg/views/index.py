@@ -13,9 +13,6 @@
 # the License.
 """Index view module for djangolg."""
 
-from __future__ import print_function
-from __future__ import unicode_literals
-
 from django.views.generic import TemplateView
 
 from djangolg import forms, methods, settings

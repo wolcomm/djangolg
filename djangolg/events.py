@@ -13,9 +13,6 @@
 # the License.
 """Event code constants for djangolg."""
 
-from __future__ import print_function
-from __future__ import unicode_literals
-
 
 EVENT_START = 0
 EVENT_QUERY_ACCEPT = 1

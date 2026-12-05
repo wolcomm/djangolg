@@ -13,9 +13,6 @@
 # the License.
 """Method definitions and exceptions for djangolg."""
 
-from __future__ import print_function
-from __future__ import unicode_literals
-
 import importlib
 
 from djangolg import events, exceptions, settings

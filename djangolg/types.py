@@ -13,9 +13,6 @@
 # the License.
 """Custom type classes for djangolg."""
 
-from __future__ import print_function
-from __future__ import unicode_literals
-
 import ipaddress
 
 

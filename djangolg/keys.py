@@ -13,9 +13,6 @@
 # the License.
 """Cryptographic key classes for djangolg."""
 
-from __future__ import print_function
-from __future__ import unicode_literals
-
 from django.core.signing import SignatureExpired, TimestampSigner
 
 from djangolg import events, exceptions, settings

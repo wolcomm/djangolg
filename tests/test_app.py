@@ -13,9 +13,6 @@
 # the License.
 """App test classes for djangolg."""
 
-from __future__ import print_function
-from __future__ import unicode_literals
-
 from django.apps import AppConfig
 from django.test import TestCase
 

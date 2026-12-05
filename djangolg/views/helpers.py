@@ -13,9 +13,6 @@
 # the License.
 """Helper functions for djangolg view classes."""
 
-from __future__ import print_function
-from __future__ import unicode_literals
-
 from django.http import HttpRequest
 
 from djangolg import exceptions

@@ -13,9 +13,6 @@
 # the License.
 """Traceroute method class for djangolg."""
 
-from __future__ import print_function
-from __future__ import unicode_literals
-
 from django import forms
 
 from djangolg import fields

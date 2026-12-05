@@ -13,9 +13,6 @@
 # the License.
 """LookingGlass view module for djangolg."""
 
-from __future__ import print_function
-from __future__ import unicode_literals
-
 from django.http import HttpRequest, JsonResponse
 from django.views.generic import View
 

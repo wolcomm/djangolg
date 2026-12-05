@@ -12,8 +12,6 @@
 # License for the specific language governing permissions and limitations under
 # the License.
 """URLConf for the djangolg test suite."""
-from __future__ import print_function
-from __future__ import unicode_literals
 
 from django.conf.urls import include, url
 

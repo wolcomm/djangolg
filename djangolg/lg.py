@@ -13,9 +13,6 @@
 # the License.
 """Looking Glass command execution module."""
 
-from __future__ import print_function
-from __future__ import unicode_literals
-
 from djangolg import dialects, models
 
 

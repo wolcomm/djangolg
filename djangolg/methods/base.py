@@ -13,9 +13,6 @@
 # the License.
 """Base method class for djangolg."""
 
-from __future__ import print_function
-from __future__ import unicode_literals
-
 from djangolg import exceptions
 
 
