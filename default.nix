@@ -1,5 +1,7 @@
 final: prev:
 let
+  inherit (final.lib) trim readFile;
+  readVersion = path: trim (readFile path);
   pythonOverlay =
     pythonFinal: pythonPrev:
     let
@@ -8,7 +10,7 @@ let
     {
       djangolg = buildPythonPackage rec {
         pname = "djangolg";
-        version = "0.2.3.dev1";
+        version = readVersion ./packaging/VERSION;
         src = ./.;
         pyproject = true;
         build-system = with pythonFinal; [ setuptools ];
