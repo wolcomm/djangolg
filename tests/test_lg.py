@@ -18,7 +18,7 @@ from django.test import TestCase
 from djangolg import dialects, methods, models
 from djangolg.lg import LookingGlass
 
-from napalm_base import NetworkDriver
+from napalm.base import NetworkDriver
 
 from tests.lg import DummyLookingGlass
 
