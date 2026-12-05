@@ -13,11 +13,11 @@
 # the License.
 """Management command test classes for djangolg."""
 
+from io import StringIO
+
 from django.core.management import call_command
 from django.core.management.base import CommandError
 from django.test import TestCase
-
-from io import StringIO
 
 
 class LGManagementTestCase(TestCase):

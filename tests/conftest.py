@@ -18,7 +18,7 @@ def pytest_configure():
     """Configure pytest."""
     from django.conf import settings
 
-    MIDDLEWARE = (
+    middleware = (
         'django.middleware.common.CommonMiddleware',
         'django.contrib.sessions.middleware.SessionMiddleware',
         'django.contrib.auth.middleware.AuthenticationMiddleware',
@@ -45,8 +45,8 @@ def pytest_configure():
                 'APP_DIRS': True,
             },
         ],
-        MIDDLEWARE=MIDDLEWARE,
-        MIDDLEWARE_CLASSES=MIDDLEWARE,
+        MIDDLEWARE=middleware,
+        MIDDLEWARE_CLASSES=middleware,
         INSTALLED_APPS=(
             'django.contrib.auth',
             'django.contrib.contenttypes',

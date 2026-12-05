@@ -25,9 +25,11 @@ class ExceptionTestCase(TestCase):
         """Test check_type helper."""
         class DummyClass(object): # noqa
             """A dummy class for testing purposes."""
+
             pass
         class DummySubClass(DummyClass): # noqa
             """A dummy subclass for testing purposes."""
+
             pass
         # these checks should pass
         pass_dict = {

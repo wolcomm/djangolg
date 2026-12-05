@@ -145,9 +145,9 @@ class Command(BaseCommand):
             self.stdout.write("Configured Routers")
             self.stdout.write(hr)
             if count:
-                for r in objects:
+                for router in objects:
                     self.stdout.write(
-                        "Index: {0}\tHostname: {1}".format(r.id, r.hostname))
+                        f"Index: {router.id}\tHostname: {router.hostname}")
             else:
                 self.stdout.write("No routers configured")
             self.stdout.write(hr)
@@ -156,8 +156,9 @@ class Command(BaseCommand):
             self.stdout.write("Configured Credentials")
             self.stdout.write(hr)
             if count:
-                for c in objects:
-                    self.stdout.write("Index: %s\tName: %s" % (c.id, c.name))
+                for credential in objects:
+                    self.stdout.write(
+                        f"Index: {credential.id}\tName: {credential.name}")
             else:
                 self.stdout.write("No credentials configured")
             self.stdout.write(hr)
@@ -166,8 +167,9 @@ class Command(BaseCommand):
             self.stdout.write("Configured Locations")
             self.stdout.write(hr)
             if count:
-                for l in objects:
-                    self.stdout.write("Index: %s\tName: %s" % (l.id, l.name))
+                for location in objects:
+                    self.stdout.write(
+                        f"Index: {location.id}\tName: {location.name}")
             else:
                 self.stdout.write("No locations configured")
             self.stdout.write(hr)
