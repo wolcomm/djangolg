@@ -13,15 +13,12 @@
 # the License.
 """URL definitions for djangolg."""
 
-from __future__ import print_function
-from __future__ import unicode_literals
-
-from django.conf.urls import url
+from django.urls import path
 
 from djangolg import views
 
 urlpatterns = [
-    url(r'^$', views.IndexView.as_view(), name="djangolg-index"),
-    url(r'^enter/$', views.AcceptTermsView.as_view(), name="djangolg-enter"),
-    url(r'^lg/$', views.LookingGlassJsonView.as_view(), name="djangolg-lg"),
+    path(r'^$', views.IndexView.as_view(), name="djangolg-index"),
+    path(r'^enter/$', views.AcceptTermsView.as_view(), name="djangolg-enter"),
+    path(r'^lg/$', views.LookingGlassJsonView.as_view(), name="djangolg-lg"),
 ]

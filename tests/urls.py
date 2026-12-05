@@ -13,8 +13,8 @@
 # the License.
 """URLConf for the djangolg test suite."""
 
-from django.conf.urls import include, url
+from django.urls import include, path
 
 urlpatterns = [
-    url(r'^', include('djangolg.urls'))
+    path(r'^', include('djangolg.urls'))
 ]
