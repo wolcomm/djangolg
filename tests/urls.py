@@ -16,5 +16,5 @@
 from django.urls import include, path
 
 urlpatterns = [
-    path(r'^', include('djangolg.urls'))
+    path('', include('djangolg.urls'))
 ]

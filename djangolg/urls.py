@@ -18,7 +18,7 @@ from django.urls import path
 from djangolg import views
 
 urlpatterns = [
-    path(r'^$', views.IndexView.as_view(), name="djangolg-index"),
-    path(r'^enter/$', views.AcceptTermsView.as_view(), name="djangolg-enter"),
-    path(r'^lg/$', views.LookingGlassJsonView.as_view(), name="djangolg-lg"),
+    path('', views.IndexView.as_view(), name="djangolg-index"),
+    path('enter/', views.AcceptTermsView.as_view(), name="djangolg-enter"),
+    path('lg/', views.LookingGlassJsonView.as_view(), name="djangolg-lg"),
 ]
